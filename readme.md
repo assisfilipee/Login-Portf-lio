@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/login-portfolio.png" width="600">
+  <img src="login-portfolio.png" alt="Preview do projeto" width="600">
 </p>
 
 ## Login Para o Meu Portfólio
